@@ -22,6 +22,12 @@ curl -sS http://127.0.0.1:8080/api/questions \
 
 The handbook answer is three hand tools. Look for `tool-loans.md` in `retrievedSources`. If you ask about a topic outside the handbook, such as the distance to the Moon, the app is designed to say it couldn't find the information.
 
+## Example run
+
+The terminal capture shows two actual requests against the app. The first finds the handbook's tool-loan limit, and the second asks about something outside the handbook. The capture uses port 18080. The commands above use the default port 8080.
+
+![Terminal output showing the handbook answer, its source, and the fallback for an unrelated question](docs/rag-demo.png)
+
 ## How it works
 
 1. Load the original Markdown articles in `src/main/resources/knowledge/`. Each short article is one retrieval unit.
